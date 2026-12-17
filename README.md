@@ -37,10 +37,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yutooop&show_icons=true&theme=radical&hide_border=true&bg_color=0f2027" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yutooop&layout=compact&theme=radical&hide_border=true&bg_color=0f2027" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yutooop&show_icons=true&title_color=ff6a00&icon_color=ff8a2b&text_color=e6edf3&ring_color=ff6a00&bg_color=0f2027&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yutooop&layout=compact&title_color=ff6a00&icon_color=ff8a2b&text_color=e6edf3&ring_color=ff6a00&bg_color=0f2027&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yutooop&theme=radical&hide_border=true&background=0f2027" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yutooop&hide_border=true&background=0f2027&ring=ff6a00&fire=ff6a00&currStreakNum=ff8a2b&sideNums=ff8a2b&currStreakLabel=ff6a00&sideLabels=e6edf3&dates=9fb3bf&stroke=2c5364" />
 
 </div>
 
@@ -48,7 +48,7 @@
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Yutooop&theme=radical&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=Yutooop&theme=gruvbox&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -56,7 +56,7 @@
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border_color=ff6a00&quote_color=ff8a2b" />
 
 </div>
 
