@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:ff6a00&height=200&section=header&text=Hi%2C%20I'm%20Jules&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Tinkerer%20%E2%80%A2%20Always%20Learning&descAlignY=58&descSize=18" width="100%"/>
+<img src="./banner.png" alt="Hi, I'm Jules" width="100%"/>
 
 <a href="https://github.com/Yutooop">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6A00&center=true&vCenter=true&width=600&lines=Building+cool+things;Learning+something+new+every+day;Open+to+collaboration" alt="Typing SVG" />
